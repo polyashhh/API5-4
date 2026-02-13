@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КТ №4. Геолокация и Хранилища</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <section>
+            <h2>Определение местоположения</h2>
+            <button id="getLocationBtn">Определить местоположение</button>
+            <button id="mockLocationBtn">Тестовые координаты</button>
+            <div class="location-info">
+                <p>Широта: <span id="latitude">-</span></p>
+                <p>Долгота: <span id="longitude">-</span></p>
+                <p id="locationStatus">Готово</p>
+            </div>
+        </section>
+        <div class="columns">
+            <section>
+                <h2>LocalStorage</h2>
+                <textarea id="commentInput" placeholder="Комментарий"></textarea>
+                <button id="saveToLocalBtn" disabled>Сохранить в LocalStorage</button>
+                <button id="clearLocalBtn">Очистить</button>
+                <h3>Сохраненные данные:</h3>
+                <div id="localStorageData" class="data-list"></div>
+            </section>
+            <section>
+                <h2>IndexedDB</h2>
+                <textarea id="commentInputDB" placeholder="Комментарий"></textarea>
+                <button id="saveToIndexedDBBtn" disabled>Сохранить в IndexedDB</button>
+                <button id="clearIndexedDBBtn">Очистить</button>
+                <h3>Сохраненные данные:</h3>
+                <div id="indexedDBData" class="data-list"></div>
+            </section>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
